@@ -1,0 +1,20 @@
+{
+  "name": "smsapi_client",
+  "package": "smsapi-client",
+  "version": "1.0.0",
+  "title": "مكتبة smsapi_client — مكتبة smsapi للغة APL للغة APL",
+  "description": "مكتبة smsapi للغة APL. كلمات عربية للغة APL تلف حزمة smsapi.",
+  "entry": "smsapi_client_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "smsapi-client"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "smsapi_client"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-smsapi_client"
+}
